@@ -47,7 +47,13 @@ export function program(payload: Record<string, unknown>) {
   });
   check(
     Array.isArray(args) &&
-      ((args.length === 1 && isPlainObject(args[0])) ||
+      ((args.length === 1 &&
+        typeof args[0] === "string" &&
+        /^async \(\) => await produck\.getRoute\("[a-zA-Z0-9_.:/-]{1,200}"\)$/.test(
+          code,
+        ) &&
+        !args[0].includes("..")) ||
+        (args.length === 1 && isPlainObject(args[0])) ||
         (args.length === 2 &&
           typeof args[0] === "string" &&
           isPlainObject(args[1]))),

@@ -94,12 +94,14 @@ it("mock only: accepts bounded MCP schemas, reviewed helper calls and colon/slas
     'async () => await produck.call({"route_id":"exa:post:/search","body":{"query":"MEA","numResults":3}})';
   const searchCode =
     'async () => await produck.search("web search",{"provider":"exa","limit":3})';
+  const routeCode = 'async () => await produck.getRoute("exa:post:/search")';
   vi.stubEnv(
     "PRODUCK_REVIEWED_CODE_SHA256",
-    [digest(callCode), digest(searchCode)].join(","),
+    [digest(callCode), digest(searchCode), digest(routeCode)].join(","),
   );
   expect(program({ code: callCode })).toBe(callCode);
   expect(program({ code: searchCode })).toBe(searchCode);
+  expect(program({ code: routeCode })).toBe(routeCode);
   expect(() =>
     program({ code: 'async () => await produck.call({"x":1}); eval()' }),
   ).toThrow();
@@ -140,14 +142,24 @@ it("mock only: accepts bounded MCP schemas, reviewed helper calls and colon/slas
     return Response.json({
       jsonrpc: "2.0",
       id,
-      result: { structuredContent: { result: { status: 200 } } },
+      result: {
+        structuredContent: {
+          result: {
+            route_id: "exa:post:/search",
+            status: 200,
+            body: { results: [] },
+          },
+          error: null,
+          latency_ms: 20,
+        },
+      },
     });
   });
   vi.stubGlobal("fetch", mcpFetch);
   const client = new Hosted("live-shape");
   expect(await client.open()).toEqual(["search", "execute"]);
   expect(await client.invoke("execute", { code: callCode })).toEqual({
-    result: { status: 200 },
+    results: [],
   });
   await client.close();
 

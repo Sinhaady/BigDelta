@@ -4,7 +4,7 @@ BidDelta helps procurement, finance and engineering teams find bid commitments t
 
 **[Open the read-only demo](https://biddelta-tender-review.goldenpineapple1024.chatgpt.site)** · [Watch or download the 83-second walkthrough](docs/BidDelta-offline.webm) · [Verification ledger](LIVE_VERIFICATION.md)
 
-The public demo uses three selected government PDFs from a closed tender and a fictional company. The writable workspace runs on a persistent Node server. Hosted Produck execution and model inference remain unverified.
+The public demo uses three selected government PDFs from a closed tender and a fictional company. The writable workspace runs on a persistent Node server. Hosted Produck MCP and REST execution have been verified. Model inference remains unverified.
 
 ![Bid review showing two outdated entries and a missing hardcopy deadline](docs/screenshots/review-1440.png)
 
@@ -44,9 +44,11 @@ The [environment template](.env.example) documents required formats. Copy settin
 
 ### Produck
 
-The primary **MCP** adapter negotiates a session, checks the tool schemas, and permits only reviewed Code Mode programs. Search ranks reviewed routes. A separate attachment capability can follow an official index to a PDF. The investigator records the execution trail and checks the downloaded document before citing a clause. **REST** is a separately selected transport. Local tests simulate both paths. No account route, two-service live run or remote billing result is claimed.
+The primary **MCP** adapter negotiates a session, checks the tool schemas, and permits only reviewed Code Mode programs. Search ranks reviewed routes. A separate attachment capability can follow an official index to a PDF. The investigator records the execution trail and checks the downloaded document before citing a clause. **REST** is a separately selected transport. Local tests simulate both paths. A live investigation on 1 January 2027 used Exa search and Firecrawl scrape through MCP to obtain the ICAR tender PDF, preserving both execution records. REST search, schema lookup and Exa execution also succeeded. See [live evidence](docs/live-icar-evidence.json) and [verification](LIVE_VERIFICATION.md#live-produck-run). Actual billing remains unknown.
 
 Use the [integration guide](PRODUCK_INTEGRATION.md) before configuring grants. Preserve 250 credits and establish a maximum charge before any potentially billable operation. Optional Gemini and Groq extraction requires separately approved document hashes. Model suggestions remain subject to human review.
+
+[Live MCP investigation screenshot](docs/screenshots/live-integrations.png)
 
 ### Architecture
 

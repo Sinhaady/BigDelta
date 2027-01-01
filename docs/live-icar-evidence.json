@@ -1,0 +1,246 @@
+{
+  "run": "0a0c3654-f3f0-40bf-8637-82af6cb57e09",
+  "started": "2027-01-01T11:39:42.377Z",
+  "finished": "2027-01-01T11:40:01.187Z",
+  "status": "partial",
+  "tender": "2026_DARE_937190_1",
+  "document": {
+    "url": "https://circot.icar.gov.in/sites/default/files/E_TENDER_No_52026_27.pdf",
+    "sha256": "321978146dd40c734c953d2516a8453a6a50dac5df7a12e3da580a3fa8bc61b3"
+  },
+  "discovery": [
+    {
+      "execution": 19,
+      "route": "exa:post:/search",
+      "task": "search",
+      "url": "https://circot.icar.gov.in/hi/node/1268"
+    },
+    {
+      "execution": 22,
+      "route": "firecrawl:post:/scrape",
+      "task": "links",
+      "url": "https://circot.icar.gov.in/sites/default/files/E_TENDER_No_52026_27.pdf"
+    }
+  ],
+  "executions": [
+    {
+      "id": 14,
+      "service": "exa",
+      "transport": "MCP",
+      "operation": "search",
+      "request": "query, provider",
+      "status": "cached",
+      "sources": null,
+      "ms": null,
+      "started": "2027-01-01T11:39:42.401Z",
+      "reported": null
+    },
+    {
+      "id": 15,
+      "service": "Exa",
+      "transport": "MCP",
+      "operation": "route",
+      "request": "exa:post:/search",
+      "status": "cached",
+      "sources": null,
+      "ms": null,
+      "started": "2027-01-01T11:39:42.406Z",
+      "reported": null
+    },
+    {
+      "id": 16,
+      "service": "Produck MCP",
+      "transport": "MCP",
+      "operation": "initialize",
+      "request": "initialize",
+      "status": "success",
+      "sources": null,
+      "ms": 277,
+      "started": "2027-01-01T11:39:42.413Z",
+      "reported": null
+    },
+    {
+      "id": 17,
+      "service": "Produck MCP",
+      "transport": "MCP",
+      "operation": "notifications/initialized",
+      "request": "notifications/initialized",
+      "status": "success",
+      "sources": null,
+      "ms": 263,
+      "started": "2027-01-01T11:39:42.701Z",
+      "reported": null
+    },
+    {
+      "id": 18,
+      "service": "Produck MCP",
+      "transport": "MCP",
+      "operation": "tools/list",
+      "request": "tools/list",
+      "status": "success",
+      "sources": null,
+      "ms": 287,
+      "started": "2027-01-01T11:39:42.967Z",
+      "reported": null
+    },
+    {
+      "id": 19,
+      "service": "Exa",
+      "transport": "MCP",
+      "operation": "tools/call",
+      "request": "execute",
+      "status": "success",
+      "sources": 1,
+      "ms": 2261,
+      "started": "2027-01-01T11:39:43.263Z",
+      "reported": null
+    },
+    {
+      "id": 20,
+      "service": "firecrawl",
+      "transport": "MCP",
+      "operation": "tools/call",
+      "request": "search",
+      "status": "success",
+      "sources": null,
+      "ms": 1610,
+      "started": "2027-01-01T11:39:45.550Z",
+      "reported": null
+    },
+    {
+      "id": 21,
+      "service": "Firecrawl",
+      "transport": "MCP",
+      "operation": "route",
+      "request": "firecrawl:post:/scrape",
+      "status": "cached",
+      "sources": null,
+      "ms": null,
+      "started": "2027-01-01T11:39:47.175Z",
+      "reported": null
+    },
+    {
+      "id": 22,
+      "service": "Firecrawl",
+      "transport": "MCP",
+      "operation": "tools/call",
+      "request": "execute",
+      "status": "success",
+      "sources": 1,
+      "ms": 11483,
+      "started": "2027-01-01T11:39:47.185Z",
+      "reported": null
+    }
+  ],
+  "identity": [
+    {
+      "field": "identifier",
+      "value": "2026_DARE_937190_1",
+      "page": 1,
+      "status": "Needs review"
+    },
+    {
+      "field": "issuer",
+      "value": "DIRECTOR, ICAR-CIRCOT, MATUNGA, MUMBAI",
+      "page": 2,
+      "status": "Needs review"
+    }
+  ],
+  "findings": [
+    {
+      "field": "fees",
+      "status": "Verified",
+      "effective": "₹ 1,000",
+      "page": 1
+    },
+    {
+      "field": "emd",
+      "status": "Verified",
+      "effective": "₹ 40,300",
+      "page": 1
+    },
+    {
+      "field": "deadline",
+      "status": "Verified",
+      "effective": "22-Dec-2026 03:00 PM",
+      "page": 2
+    },
+    {
+      "field": "opening",
+      "status": "Verified",
+      "effective": "24-Dec-2026 12:00 PM",
+      "page": 2
+    },
+    {
+      "field": "duration",
+      "status": "Needs review",
+      "effective": "150",
+      "page": 2
+    },
+    {
+      "field": "instructions",
+      "status": "Needs review",
+      "effective": "Bidders has to submit EMD offline through Demand draft submitting to the Institute and get the receipt, scan the EMD DD and upload the same in the technical bid.",
+      "page": 8
+    },
+    {
+      "field": "technical",
+      "status": "Needs review",
+      "effective": "The contractors should be registered as Class V contractors with Government organizations, namely CPWD or State PWD .",
+      "page": 26
+    },
+    {
+      "field": "turnover",
+      "status": "Needs review",
+      "effective": "the applicant has achieved a minimum annual turnover (as certified by chartered accountant (CA)) of at least two (2) times the estimated cost of the work in any of the year over a period of last seven years, ending 31st March of previous year.",
+      "page": 26
+    },
+    {
+      "field": "experience",
+      "status": "Needs review",
+      "effective": "successfully completed or substantially completed similar works during last seven years ending last day of month previous to the one in which applications are invited should be either of the following: - 1.1 Three similar completed works costing not less than the amount equal to 40 (forty) percent of the estimated cost; or 1.2 Two similar completed works costing not less than the amount equal to 50 (fifty) percent of the estimated cost; or 1.3 One similar completed work costing not less than the amount equal to 80 (eighty) percent of the estimated cost.",
+      "page": 26
+    }
+  ],
+  "rest": {
+    "run": "433fb6b7-d0e7-4ec6-8824-95e56db8f03e",
+    "executions": [
+      {
+        "id": 23,
+        "service": "exa",
+        "transport": "REST",
+        "operation": "search",
+        "request": "query, provider",
+        "status": "success",
+        "ms": 1657,
+        "started": "2027-01-01T11:42:46.829Z",
+        "reported": null
+      },
+      {
+        "id": 24,
+        "service": "Exa",
+        "transport": "REST",
+        "operation": "route",
+        "request": "exa:post:/search",
+        "status": "success",
+        "ms": 2082,
+        "started": "2027-01-01T11:42:48.502Z",
+        "reported": null
+      },
+      {
+        "id": 25,
+        "service": "Exa",
+        "transport": "REST",
+        "operation": "call",
+        "request": "exa:post:/search · route_id, body",
+        "status": "success",
+        "ms": 3368,
+        "started": "2027-01-01T11:42:50.597Z",
+        "reported": null
+      }
+    ],
+    "resultCount": 10,
+    "matchedPdf": true
+  },
+  "billing": "No provider charge field returned. Operator reported no usage displayed after the MCP run. Local reservations are operator planning estimates, not measured costs."
+}

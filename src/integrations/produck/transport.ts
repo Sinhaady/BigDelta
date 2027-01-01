@@ -55,6 +55,13 @@ export function normalize(data: unknown) {
       !("success" in data && data.success === false),
     "Invalid provider response",
   );
+  if ("route_id" in data && "status" in data)
+    check(
+      typeof data.status === "number" &&
+        data.status >= 200 &&
+        data.status < 300,
+      "Provider execution rejected",
+    );
   return data;
 }
 function executionId(data: object) {
@@ -63,6 +70,27 @@ function executionId(data: object) {
 }
 
 function toolResult(data: Record<string, unknown>) {
+  const response = decodeTool(data);
+  if ("result" in response && "latency_ms" in response) {
+    const result = normalize(response.result);
+    if ("route_id" in result) {
+      check(
+        "status" in result &&
+          typeof result.status === "number" &&
+          result.status >= 200 &&
+          result.status < 300 &&
+          "body" in result,
+        "Provider execution rejected",
+      );
+      return normalize(
+        typeof result.body === "string" ? JSON.parse(result.body) : result.body,
+      );
+    }
+    return result;
+  }
+  return response;
+}
+function decodeTool(data: Record<string, unknown>) {
   if (data.structuredContent !== undefined)
     return normalize(data.structuredContent);
   const text = z

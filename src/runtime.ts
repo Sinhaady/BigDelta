@@ -41,6 +41,7 @@ const bindings = z.object({
       argsKey: argsKey.optional(),
       estimate: z.number().nonnegative().optional(),
       output: z.string().regex(/^\w+$/).optional(),
+      reviewedUrls: z.array(z.string().refine(official)).optional(),
       schemaHash: z.string().regex(/^[a-f0-9]{64}$/),
     }),
   ),
@@ -433,7 +434,11 @@ export async function discover(
           )
             .flatMap((s) => s.match(/https:\/\/[^\s"<>]+/gi) || [])
             .map((s) => s.replace(/[),.;]+$/, ""))
-            .filter(official),
+            .filter(
+              (link) =>
+                official(link) &&
+                (!route.reviewedUrls || route.reviewedUrls.includes(link)),
+            ),
         ),
       ];
       const pdfs = links.filter(pdfLink).slice(0, 6);

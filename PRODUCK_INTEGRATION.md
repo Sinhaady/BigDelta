@@ -1,5 +1,10 @@
 # Produck integration record · 1 January 2027
 
+**Live update, 1 January 2027** ? Hosted MCP and REST passed, including a fresh Exa and Firecrawl pair through the application. See [live verification](LIVE_VERIFICATION.md#live-produck-run) and [sanitized evidence](docs/live-icar-evidence.json). Prior offline status descriptions below are historical. Billing and model inference still need confirmation.
+
+To reproduce the reviewed ICAR plan, configure the private shell with PRODUCK_LIVE_MODE=true, LLM_LIVE=false, the current settled PRODUCK_CONFIRMED_BALANCE, an explicitly approved PRODUCK_MAX_CHARGE reservation, PRODUCK_RUN_BUDGET and MAX_EXTERNAL_CALLS=15. Run `node --env-file=.env --import tsx scripts/icar-live.ts --approved`. The script uses the recorded route hashes, so a changed schema stops the run for review. Cached responses may be reused and do not count as fresh contributions.
+
+
 ## Current checks
 
 [Live verification](LIVE_VERIFICATION.md) separates model metadata, published tools and observed execution. The public quickstart supplied no worst-case per-operation cost. The user authorized free credits only. The 250 floor remains binding.

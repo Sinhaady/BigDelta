@@ -1,5 +1,8 @@
 # Recording guide
 
+**Live update, 1 January 2027** ? Hosted MCP and REST passed, including a fresh Exa and Firecrawl pair through the application. See [live verification](LIVE_VERIFICATION.md#live-produck-run) and [sanitized evidence](docs/live-icar-evidence.json). Prior offline status descriptions below are historical. Billing and model inference still need confirmation.
+
+
 [Watch the captioned historical walkthrough](docs/BidDelta-offline.webm) · 82.56 seconds. This recording shows the local workflow, an empty provider ledger and a fictional bidder. It is separate from the proposed live recording below.
 
 ## Offline backup · 2 minutes 40 seconds

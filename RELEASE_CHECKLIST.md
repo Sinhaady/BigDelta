@@ -15,9 +15,9 @@
 
 ## Required before full release
 
-- [ ] Confirm a provider-enforced maximum per operation covering errors and session traffic. Verify settled free balance and preserve 250. Local ledger checks cannot constrain an unknown remote tariff.
-- [ ] Approve exact MCP control messages. Capture actual protocol, tools, schemas and service discovery. Verify provider Connections and approved bindings.
-- [ ] Run two complementary services in one fresh investigation. Trace returned source URLs, execution records and reviewed citations. Reconcile actual billing. Verify REST separately.
+- [ ] Confirm actual settled free-credit usage. The operator authorized using the 500 free credits with unknown pricing for the live verification. The existing application limits and local reservations do not enforce the remote tariff.
+- [x] Hosted MCP handshake, compatible search and execute schemas, and live Exa and Firecrawl route discovery verified.
+- [x] Two complementary services executed in one investigation. Source trail, stored PDF and 11 citations verified. Separate REST discovery and execution passed.
 - [ ] Confirm a free-only inference boundary and approved document hashes before testing live structured model outputs.
 - [ ] Deploy the protected writable service with persistent storage, verify public HTTPS, auth, SSE, restart and reports. The static public site covers judge access only.
 - [ ] Confirm branch CI, organizer pairing and build trace, theme and replay evidence. Capture real provider footage and complete the submission through the organizer portal. No automated submission or release tag.

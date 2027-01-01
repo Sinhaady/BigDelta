@@ -1,5 +1,8 @@
 # BidDelta 3.0 · delivery report
 
+**Live update, 1 January 2027** ? Hosted MCP and REST passed, including a fresh Exa and Firecrawl pair through the application. See [live verification](LIVE_VERIFICATION.md#live-produck-run) and [sanitized evidence](docs/live-icar-evidence.json). Prior offline status descriptions below are historical. Billing and model inference still need confirmation.
+
+
 **Decision on 1 January 2027** · Ready for offline review. Hold a live release and final submission.
 
 - **Product** · [Read-only public review](https://biddelta-tender-review.goldenpineapple1024.chatgpt.site), [video](docs/BidDelta-offline.webm) and the private Next.js workspace. Full offline review, corrections and export exercised. Human checks are essential for nonstandard terms.
